@@ -1,0 +1,193 @@
+{
+  "auth_split": {
+    "none": 13,
+    "write": 27
+  },
+  "days": 7,
+  "generated_at": "2026-11-30T23:48:39.254661+00:00",
+  "per_client": [
+    {
+      "calls": 27,
+      "client": "sabueso",
+      "degraded": 0,
+      "errors": 1,
+      "top_tools": [
+        {
+          "calls": 11,
+          "tool": "person_brief"
+        },
+        {
+          "calls": 5,
+          "tool": "wine_owner_lookup"
+        },
+        {
+          "calls": 5,
+          "tool": "sf_search"
+        }
+      ]
+    },
+    {
+      "calls": 13,
+      "client": "michael@vinesofmendoza.com",
+      "degraded": 0,
+      "errors": 0,
+      "top_tools": [
+        {
+          "calls": 11,
+          "tool": "ns_suiteql_query"
+        },
+        {
+          "calls": 2,
+          "tool": "sf_soql_query"
+        }
+      ]
+    }
+  ],
+  "per_day": {
+    "2026-11-24": 4,
+    "2026-11-25": 17,
+    "2026-11-26": 14,
+    "2026-11-29": 2,
+    "2026-11-30": 3
+  },
+  "per_end_user": [
+    {
+      "calls": 17,
+      "end_user": "U0BBPLUK6KV",
+      "top_tools": [
+        {
+          "calls": 6,
+          "tool": "person_brief"
+        },
+        {
+          "calls": 4,
+          "tool": "sf_search"
+        },
+        {
+          "calls": 3,
+          "tool": "wine_owner_lookup"
+        }
+      ]
+    },
+    {
+      "calls": 4,
+      "end_user": "U0AJX9F7TPS",
+      "top_tools": [
+        {
+          "calls": 2,
+          "tool": "wine_owner_lookup"
+        },
+        {
+          "calls": 1,
+          "tool": "person_brief"
+        },
+        {
+          "calls": 1,
+          "tool": "ns_suiteql_query"
+        }
+      ]
+    },
+    {
+      "calls": 3,
+      "end_user": "U02G2MU8A",
+      "top_tools": [
+        {
+          "calls": 1,
+          "tool": "person_brief"
+        },
+        {
+          "calls": 1,
+          "tool": "sf_search"
+        },
+        {
+          "calls": 1,
+          "tool": "ns_suiteql_query"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "end_user": "U0A1BB76LT0",
+      "top_tools": [
+        {
+          "calls": 2,
+          "tool": "person_brief"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "end_user": "U0VG1L71Q",
+      "top_tools": [
+        {
+          "calls": 1,
+          "tool": "person_brief"
+        }
+      ]
+    }
+  ],
+  "per_tool": [
+    {
+      "calls": 15,
+      "degraded": 0,
+      "errors": 0,
+      "p50_ms": 474.0,
+      "p95_ms": 1853.4999999999977,
+      "tool": "ns_suiteql_query"
+    },
+    {
+      "calls": 11,
+      "degraded": 0,
+      "errors": 0,
+      "p50_ms": 2721.0,
+      "p95_ms": 7000.5,
+      "tool": "person_brief"
+    },
+    {
+      "calls": 5,
+      "degraded": 0,
+      "errors": 0,
+      "p50_ms": 1282.0,
+      "p95_ms": 6540.999999999999,
+      "tool": "wine_owner_lookup"
+    },
+    {
+      "calls": 5,
+      "degraded": 0,
+      "errors": 1,
+      "p50_ms": 633.0,
+      "p95_ms": 5288.4,
+      "tool": "sf_search"
+    },
+    {
+      "calls": 4,
+      "degraded": 0,
+      "errors": 0,
+      "p50_ms": 179.5,
+      "p95_ms": 598.7499999999999,
+      "tool": "sf_soql_query"
+    }
+  ],
+  "prev_totals": {
+    "calls": 96,
+    "degraded": 0,
+    "error": 9,
+    "error_rate": 0.09375,
+    "ok": 87
+  },
+  "since": "2026-11-24T00:00:00+00:00",
+  "top_errors": [
+    {
+      "count": 1,
+      "error": "Malformed request https://thevinesofmendoza2.my.salesforce.com/services/data/v59.0/search/?q=FIND+%7Bt-antartida.com.ar%7D+IN+ALL+FIELDS+RETURNING+Contact%28Id%2C+FirstName%2C+LastName%2C+Email%2C+AccountId%29%2C+Account%28Id%2C+Name%2C+PersonEmail%2C+IsPersonAccount%29. Response content: [{'message\u2026 (+164 chars)"
+    }
+  ],
+  "totals": {
+    "calls": 40,
+    "degraded": 0,
+    "error": 1,
+    "error_rate": 0.025,
+    "ok": 39
+  },
+  "until": "2026-11-30T23:48:39.254661+00:00"
+}
